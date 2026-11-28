@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28T19:19:05Z",
+  "atualizadoEm": "2026-11-28T20:19:03Z",
   "mesReferencia": "2026-11",
   "tipo": "corrente",
   "taxa_usd": 5.543,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 1314.5,
-      "meta": 21405.6,
+      "meta": 21444.46,
       "leads_novos": 230,
       "ganhos": 15,
       "valor_ganhos": 53172.5,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 3343.84,
-      "meta": 19006.74,
+      "meta": 19025.69,
       "leads_novos": 197,
       "ganhos": 22,
       "valor_ganhos": 84344.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 167.29,
+      "meta": 167.3,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 667.03,
+      "meta": 667.07,
       "leads_novos": 16,
       "ganhos": 2,
       "valor_ganhos": 3331.0,
@@ -71,7 +71,7 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 28522.67,
+      "google": 28536.6,
       "meta": 0.0,
       "leads_novos": 496,
       "ganhos": 38,
@@ -101,7 +101,7 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 7241.33,
+      "google": 7250.91,
       "meta": 0.0,
       "leads_novos": 94,
       "ganhos": 6,
@@ -151,7 +151,7 @@
     ],
     "avisos": [
       "google 6351554556: total da conta 13011.56 x soma das campanhas 12872.63 (dif 138.93) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 30736.16 x soma das campanhas 30498.92 (dif 237.24) -> diferença lançada em NÃO MAPEADO",
+      "google 1301598996: total da conta 30750.09 x soma das campanhas 30512.85 (dif 237.24) -> diferença lançada em NÃO MAPEADO",
       "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 237.24",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Um vereador constrange uma...\" R$ 6.83",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, cuidado: você pode...\" R$ 83.08",
