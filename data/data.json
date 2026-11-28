@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28T14:19:04Z",
+  "atualizadoEm": "2026-11-28T15:19:01Z",
   "mesReferencia": "2026-11",
   "tipo": "corrente",
   "taxa_usd": 5.543,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 1314.5,
-      "meta": 21188.08,
+      "meta": 21242.23,
       "leads_novos": 230,
       "ganhos": 15,
       "valor_ganhos": 53172.5,
@@ -21,8 +21,8 @@
       "orcamento_diario": 797.8
     },
     "fies": {
-      "google": 3316.77,
-      "meta": 18886.97,
+      "google": 3324.49,
+      "meta": 18912.34,
       "leads_novos": 196,
       "ganhos": 22,
       "valor_ganhos": 84344.0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 664.87,
+      "meta": 665.1,
       "leads_novos": 16,
       "ganhos": 2,
       "valor_ganhos": 3331.0,
@@ -71,9 +71,9 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 28358.79,
+      "google": 28395.61,
       "meta": 0.0,
-      "leads_novos": 495,
+      "leads_novos": 496,
       "ganhos": 38,
       "valor_ganhos": 151299.52,
       "orcamento_diario_google": 1393.0,
@@ -101,7 +101,7 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 7159.99,
+      "google": 7174.45,
       "meta": 0.0,
       "leads_novos": 94,
       "ganhos": 6,
@@ -151,7 +151,7 @@
     ],
     "avisos": [
       "google 6351554556: total da conta 12993.64 x soma das campanhas 12854.71 (dif 138.93) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 30572.28 x soma das campanhas 30335.04 (dif 237.24) -> diferença lançada em NÃO MAPEADO",
+      "google 1301598996: total da conta 30609.10 x soma das campanhas 30371.86 (dif 237.24) -> diferença lançada em NÃO MAPEADO",
       "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 237.24",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Um vereador constrange uma...\" R$ 6.83",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, cuidado: você pode...\" R$ 83.08",
