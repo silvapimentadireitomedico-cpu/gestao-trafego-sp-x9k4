@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T01:19:04Z",
+  "atualizadoEm": "2026-11-29T02:19:06Z",
   "mesReferencia": "2026-11",
   "tipo": "corrente",
   "taxa_usd": 5.543,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 1314.5,
-      "meta": 21621.22,
+      "meta": 21645.77,
       "leads_novos": 230,
       "ganhos": 15,
       "valor_ganhos": 53172.5,
@@ -21,8 +21,8 @@
       "orcamento_diario": 797.8
     },
     "fies": {
-      "google": 3343.84,
-      "meta": 19126.17,
+      "google": 3358.97,
+      "meta": 19144.51,
       "leads_novos": 198,
       "ganhos": 22,
       "valor_ganhos": 84344.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 167.43,
+      "meta": 167.51,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 667.62,
+      "meta": 667.63,
       "leads_novos": 16,
       "ganhos": 2,
       "valor_ganhos": 3331.0,
@@ -71,7 +71,7 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 28592.69,
+      "google": 28597.15,
       "meta": 0.0,
       "leads_novos": 497,
       "ganhos": 38,
@@ -101,7 +101,7 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 7340.43,
+      "google": 7357.75,
       "meta": 0.0,
       "leads_novos": 95,
       "ganhos": 6,
@@ -151,7 +151,7 @@
     ],
     "avisos": [
       "google 6351554556: total da conta 13050.67 x soma das campanhas 12911.74 (dif 138.93) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 30806.18 x soma das campanhas 30568.94 (dif 237.24) -> diferença lançada em NÃO MAPEADO",
+      "google 1301598996: total da conta 30810.64 x soma das campanhas 30573.40 (dif 237.24) -> diferença lançada em NÃO MAPEADO",
       "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 237.24",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Um vereador constrange uma...\" R$ 6.83",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, cuidado: você pode...\" R$ 83.08",
