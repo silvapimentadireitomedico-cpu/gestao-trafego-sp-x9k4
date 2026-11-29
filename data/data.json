@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T07:19:02Z",
+  "atualizadoEm": "2026-11-29T08:19:02Z",
   "mesReferencia": "2026-11",
   "tipo": "corrente",
   "taxa_usd": 5.543,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 1314.5,
-      "meta": 21719.54,
+      "meta": 21727.58,
       "leads_novos": 230,
       "ganhos": 15,
       "valor_ganhos": 53172.5,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 3358.97,
-      "meta": 19182.76,
+      "meta": 19188.0,
       "leads_novos": 198,
       "ganhos": 22,
       "valor_ganhos": 84344.0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 672.3,
+      "meta": 672.36,
       "leads_novos": 16,
       "ganhos": 2,
       "valor_ganhos": 3331.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 168.38,
+      "meta": 168.44,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -155,8 +155,7 @@
       "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 237.24",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Um vereador constrange uma...\" R$ 6.83",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, cuidado: você pode...\" R$ 83.08",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Um médico foi condenado pela...\" R$ 83.36",
-      "meta act_758844583486507: total da conta 475.14 x soma das campanhas 475.16 (dif -0.02) -> diferença lançada em FIES"
+      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Um médico foi condenado pela...\" R$ 83.36"
     ]
   }
 }
