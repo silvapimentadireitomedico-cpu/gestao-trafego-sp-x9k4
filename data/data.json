@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T01:19:07Z",
+  "atualizadoEm": "2026-11-30T02:19:04Z",
   "mesReferencia": "2026-11",
   "tipo": "corrente",
   "taxa_usd": 5.543,
@@ -12,8 +12,8 @@
   "gastos": {
     "aux-moradia": {
       "google": 1362.55,
-      "meta": 22457.84,
-      "leads_novos": 230,
+      "meta": 22535.4,
+      "leads_novos": 231,
       "ganhos": 15,
       "valor_ganhos": 53172.5,
       "orcamento_diario_google": 38.0,
@@ -21,8 +21,8 @@
       "orcamento_diario": 797.8
     },
     "fies": {
-      "google": 3408.4,
-      "meta": 19597.08,
+      "google": 3430.82,
+      "meta": 19635.07,
       "leads_novos": 200,
       "ganhos": 22,
       "valor_ganhos": 84344.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 177.45,
+      "meta": 177.46,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 694.98,
+      "meta": 695.25,
       "leads_novos": 16,
       "ganhos": 2,
       "valor_ganhos": 3331.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 175.42,
+      "meta": 175.49,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -112,7 +112,7 @@
     },
     "nao-mapeado": {
       "google": 237.24,
-      "meta": 177.18,
+      "meta": 173.27,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -147,23 +147,15 @@
         "conta": "act_320965166251046",
         "campanha": "Post do Instagram: Um médico foi condenado pela...",
         "gasto_brl": 83.36
-      },
-      {
-        "canal": "meta",
-        "conta": "act_320965166251046",
-        "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
-        "gasto_brl": 3.91
       }
     ],
     "avisos": [
       "google 6351554556: total da conta 13204.87 x soma das campanhas 13065.94 (dif 138.93) -> diferença lançada em DIREITO MÉDICO",
       "google 1301598996: total da conta 30828.47 x soma das campanhas 30591.23 (dif 237.24) -> diferença lançada em NÃO MAPEADO",
       "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 237.24",
-      "meta act_320965166251046: total da conta 40554.12 x soma das campanhas 40550.21 (dif 3.91) -> diferença lançada em NÃO MAPEADO",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Um vereador constrange uma...\" R$ 6.83",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, cuidado: você pode...\" R$ 83.08",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Um médico foi condenado pela...\" R$ 83.36",
-      "NÃO MAPEADO: meta act_320965166251046 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 3.91"
+      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Um médico foi condenado pela...\" R$ 83.36"
     ]
   }
 }
