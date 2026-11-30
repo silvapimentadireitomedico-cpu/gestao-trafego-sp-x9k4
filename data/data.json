@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T07:19:05Z",
+  "atualizadoEm": "2026-11-30T08:19:08Z",
   "mesReferencia": "2026-11",
   "tipo": "corrente",
   "taxa_usd": 5.543,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 1362.55,
-      "meta": 22644.21,
+      "meta": 22652.11,
       "leads_novos": 231,
       "ganhos": 15,
       "valor_ganhos": 53172.5,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 3434.38,
-      "meta": 19684.52,
+      "meta": 19688.71,
       "leads_novos": 200,
       "ganhos": 22,
       "valor_ganhos": 84344.0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 697.49,
+      "meta": 697.54,
       "leads_novos": 16,
       "ganhos": 2,
       "valor_ganhos": 3331.0,
@@ -71,7 +71,7 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 28638.64,
+      "google": 28651.85,
       "meta": 0.0,
       "leads_novos": 499,
       "ganhos": 38,
@@ -151,7 +151,7 @@
     ],
     "avisos": [
       "google 6351554556: total da conta 13254.05 x soma das campanhas 13115.12 (dif 138.93) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 30852.13 x soma das campanhas 30614.89 (dif 237.24) -> diferença lançada em NÃO MAPEADO",
+      "google 1301598996: total da conta 30865.34 x soma das campanhas 30628.09 (dif 237.24) -> diferença lançada em NÃO MAPEADO",
       "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 237.24",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Um vereador constrange uma...\" R$ 6.83",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, cuidado: você pode...\" R$ 83.08",
