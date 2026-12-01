@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-01T02:19:00Z",
-  "mesReferencia": "2026-11",
+  "atualizadoEm": "2026-12-01T03:19:00Z",
+  "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.5501,
   "fonte_usd": "BCB 30/11/2026",
@@ -11,28 +11,28 @@
   },
   "gastos": {
     "aux-moradia": {
-      "google": 1434.93,
-      "meta": 23340.59,
-      "leads_novos": 260,
-      "ganhos": 17,
-      "valor_ganhos": 60354.5,
+      "google": 0.0,
+      "meta": 8.6,
+      "leads_novos": 0,
+      "ganhos": 0,
+      "valor_ganhos": 0.0,
       "orcamento_diario_google": 38.0,
       "orcamento_diario_meta": 759.8,
       "orcamento_diario": 797.8
     },
     "fies": {
-      "google": 3497.55,
-      "meta": 20298.32,
-      "leads_novos": 212,
-      "ganhos": 26,
-      "valor_ganhos": 97807.0,
+      "google": 0.0,
+      "meta": 10.16,
+      "leads_novos": 0,
+      "ganhos": 0,
+      "valor_ganhos": 0.0,
       "orcamento_diario_google": 60.0,
       "orcamento_diario_meta": 517.67,
       "orcamento_diario": 577.67
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 186.82,
+      "meta": 0.0,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -41,29 +41,29 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 13522.38,
+      "google": 0.0,
       "meta": 0.0,
-      "leads_novos": 46,
-      "ganhos": 6,
-      "valor_ganhos": 38950.0,
+      "leads_novos": 0,
+      "ganhos": 0,
+      "valor_ganhos": 0.0,
       "orcamento_diario_google": 336.0,
       "orcamento_diario_meta": 0.0,
       "orcamento_diario": 336.0
     },
     "inss": {
       "google": 0.0,
-      "meta": 733.84,
-      "leads_novos": 16,
-      "ganhos": 2,
-      "valor_ganhos": 3331.0,
+      "meta": 1.08,
+      "leads_novos": 0,
+      "ganhos": 0,
+      "valor_ganhos": 0.0,
       "orcamento_diario_google": 0.0,
       "orcamento_diario_meta": 24.0,
       "orcamento_diario": 24.0
     },
     "provab": {
       "google": 0.0,
-      "meta": 184.74,
-      "leads_novos": 1,
+      "meta": 0.0,
+      "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
       "orcamento_diario_google": 0.0,
@@ -71,11 +71,11 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 29884.44,
+      "google": 0.0,
       "meta": 0.0,
-      "leads_novos": 529,
-      "ganhos": 40,
-      "valor_ganhos": 156279.52,
+      "leads_novos": 0,
+      "ganhos": 0,
+      "valor_ganhos": 0.0,
       "orcamento_diario_google": 1393.0,
       "orcamento_diario_meta": 0.0,
       "orcamento_diario": 1393.0
@@ -91,28 +91,28 @@
       "orcamento_diario": 0.0
     },
     "seg-vida": {
-      "google": 2033.05,
+      "google": 0.0,
       "meta": 0.0,
-      "leads_novos": 22,
-      "ganhos": 4,
-      "valor_ganhos": 11836.0,
+      "leads_novos": 0,
+      "ganhos": 0,
+      "valor_ganhos": 0.0,
       "orcamento_diario_google": 141.0,
       "orcamento_diario_meta": 0.0,
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 7599.93,
+      "google": 0.0,
       "meta": 0.0,
-      "leads_novos": 101,
-      "ganhos": 6,
-      "valor_ganhos": 22300.0,
+      "leads_novos": 0,
+      "ganhos": 0,
+      "valor_ganhos": 0.0,
       "orcamento_diario_google": 250.0,
       "orcamento_diario_meta": 0.0,
       "orcamento_diario": 250.0
     },
     "nao-mapeado": {
-      "google": 237.24,
-      "meta": 173.27,
+      "google": 0.0,
+      "meta": 0.0,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -123,39 +123,7 @@
   },
   "mapa_gasto": {
     "versao_regras": "2026-10-09",
-    "nao_mapeado": [
-      {
-        "canal": "google",
-        "conta": "1301598996",
-        "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
-        "gasto_brl": 237.24
-      },
-      {
-        "canal": "meta",
-        "conta": "act_320965166251046",
-        "campanha": "Post do Instagram: Um vereador constrange uma...",
-        "gasto_brl": 6.83
-      },
-      {
-        "canal": "meta",
-        "conta": "act_320965166251046",
-        "campanha": "Post do Instagram: Médico, cuidado: você pode...",
-        "gasto_brl": 83.08
-      },
-      {
-        "canal": "meta",
-        "conta": "act_320965166251046",
-        "campanha": "Post do Instagram: Um médico foi condenado pela...",
-        "gasto_brl": 83.36
-      }
-    ],
-    "avisos": [
-      "google 6351554556: total da conta 13522.38 x soma das campanhas 13383.45 (dif 138.93) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 32154.73 x soma das campanhas 31917.49 (dif 237.24) -> diferença lançada em NÃO MAPEADO",
-      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 237.24",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Um vereador constrange uma...\" R$ 6.83",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, cuidado: você pode...\" R$ 83.08",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Um médico foi condenado pela...\" R$ 83.36"
-    ]
+    "nao_mapeado": [],
+    "avisos": []
   }
 }
