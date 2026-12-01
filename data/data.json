@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T16:20:46Z",
+  "atualizadoEm": "2026-12-01T17:19:11Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.5686,
@@ -7,13 +7,13 @@
   "fontes": {
     "google": "ok",
     "meta": "ok",
-    "pipedrive": "erro"
+    "pipedrive": "ok"
   },
   "gastos": {
     "aux-moradia": {
       "google": 21.67,
-      "meta": 314.98,
-      "leads_novos": 2,
+      "meta": 364.21,
+      "leads_novos": 3,
       "ganhos": 0,
       "valor_ganhos": 0.0,
       "orcamento_diario_google": 38.0,
@@ -22,8 +22,8 @@
     },
     "fies": {
       "google": 5.79,
-      "meta": 232.78,
-      "leads_novos": 3,
+      "meta": 255.25,
+      "leads_novos": 5,
       "ganhos": 1,
       "valor_ganhos": 2691.0,
       "orcamento_diario_google": 60.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 3.05,
+      "meta": 3.36,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -41,9 +41,9 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 197.75,
+      "google": 203.85,
       "meta": 0.0,
-      "leads_novos": 0,
+      "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
       "orcamento_diario_google": 336.0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 27.83,
+      "meta": 30.24,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 4.55,
+      "meta": 5.73,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -71,11 +71,11 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 527.85,
+      "google": 728.37,
       "meta": 0.0,
-      "leads_novos": 5,
-      "ganhos": 0,
-      "valor_ganhos": 0.0,
+      "leads_novos": 8,
+      "ganhos": 1,
+      "valor_ganhos": 3990.0,
       "orcamento_diario_google": 1393.0,
       "orcamento_diario_meta": 0.0,
       "orcamento_diario": 1393.0
@@ -101,7 +101,7 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 119.13,
+      "google": 132.06,
       "meta": 0.0,
       "leads_novos": 4,
       "ganhos": 0,
