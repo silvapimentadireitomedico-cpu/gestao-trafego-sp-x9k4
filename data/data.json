@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T01:19:04Z",
+  "atualizadoEm": "2026-12-02T02:19:02Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.5686,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 55.23,
-      "meta": 599.64,
+      "meta": 649.3,
       "leads_novos": 7,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -21,8 +21,8 @@
       "orcamento_diario": 797.8
     },
     "fies": {
-      "google": 24.49,
-      "meta": 413.28,
+      "google": 35.99,
+      "meta": 440.52,
       "leads_novos": 8,
       "ganhos": 2,
       "valor_ganhos": 5181.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 7.4,
+      "meta": 7.56,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 409.55,
+      "google": 420.52,
       "meta": 0.0,
       "leads_novos": 2,
       "ganhos": 0,
@@ -52,17 +52,17 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 34.72,
+      "meta": 34.77,
       "leads_novos": 0,
-      "ganhos": 0,
-      "valor_ganhos": 0.0,
+      "ganhos": 1,
+      "valor_ganhos": 1791.0,
       "orcamento_diario_google": 0.0,
       "orcamento_diario_meta": 24.0,
       "orcamento_diario": 24.0
     },
     "provab": {
       "google": 0.0,
-      "meta": 8.41,
+      "meta": 8.43,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -71,9 +71,9 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 1259.61,
+      "google": 1273.78,
       "meta": 0.0,
-      "leads_novos": 22,
+      "leads_novos": 23,
       "ganhos": 3,
       "valor_ganhos": 13970.0,
       "orcamento_diario_google": 1393.0,
@@ -91,7 +91,7 @@
       "orcamento_diario": 0.0
     },
     "seg-vida": {
-      "google": 43.32,
+      "google": 58.22,
       "meta": 0.0,
       "leads_novos": 0,
       "ganhos": 1,
@@ -101,7 +101,7 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 245.15,
+      "google": 268.53,
       "meta": 0.0,
       "leads_novos": 7,
       "ganhos": 0,
