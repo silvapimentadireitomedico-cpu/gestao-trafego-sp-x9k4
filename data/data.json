@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T08:19:05Z",
+  "atualizadoEm": "2026-12-03T09:19:09Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.5912,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 113.6,
-      "meta": 1566.59,
+      "meta": 1576.17,
       "leads_novos": 25,
       "ganhos": 4,
       "valor_ganhos": 13162.0,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 133.44,
-      "meta": 1071.35,
+      "meta": 1079.21,
       "leads_novos": 23,
       "ganhos": 2,
       "valor_ganhos": 5181.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 12.37,
+      "meta": 12.42,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 61.71,
+      "meta": 62.83,
       "leads_novos": 0,
       "ganhos": 1,
       "valor_ganhos": 1791.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 14.92,
+      "meta": 15.0,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -71,7 +71,7 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 2701.95,
+      "google": 2714.2,
       "meta": 0.0,
       "leads_novos": 59,
       "ganhos": 6,
@@ -124,8 +124,6 @@
   "mapa_gasto": {
     "versao_regras": "2026-10-09",
     "nao_mapeado": [],
-    "avisos": [
-      "meta act_758844583486507: total da conta 51.85 x soma das campanhas 51.82 (dif 0.03) -> diferença lançada em FIES"
-    ]
+    "avisos": []
   }
 }
