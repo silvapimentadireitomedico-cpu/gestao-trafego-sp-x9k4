@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T18:19:07Z",
+  "atualizadoEm": "2026-12-03T19:19:07Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.6065,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 147.92,
-      "meta": 1921.22,
+      "meta": 1946.0,
       "leads_novos": 29,
       "ganhos": 4,
       "valor_ganhos": 13162.0,
@@ -22,8 +22,8 @@
     },
     "fies": {
       "google": 155.69,
-      "meta": 1337.91,
-      "leads_novos": 31,
+      "meta": 1362.1,
+      "leads_novos": 33,
       "ganhos": 2,
       "valor_ganhos": 5181.0,
       "orcamento_diario_google": 60.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 14.88,
+      "meta": 15.27,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 867.66,
+      "google": 892.52,
       "meta": 0.0,
       "leads_novos": 3,
       "ganhos": 0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 74.98,
+      "meta": 76.57,
       "leads_novos": 0,
       "ganhos": 1,
       "valor_ganhos": 1791.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 17.37,
+      "meta": 17.42,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -71,9 +71,9 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 3220.91,
+      "google": 3226.0,
       "meta": 0.0,
-      "leads_novos": 66,
+      "leads_novos": 68,
       "ganhos": 7,
       "valor_ganhos": 22453.0,
       "orcamento_diario_google": 1393.0,
@@ -91,7 +91,7 @@
       "orcamento_diario": 0.0
     },
     "seg-vida": {
-      "google": 187.88,
+      "google": 191.12,
       "meta": 0.0,
       "leads_novos": 0,
       "ganhos": 1,
@@ -101,9 +101,9 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 680.58,
+      "google": 697.47,
       "meta": 0.0,
-      "leads_novos": 17,
+      "leads_novos": 18,
       "ganhos": 0,
       "valor_ganhos": 0.0,
       "orcamento_diario_google": 250.0,
