@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T01:19:03Z",
+  "atualizadoEm": "2026-12-03T02:19:16Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.5912,
@@ -12,17 +12,17 @@
   "gastos": {
     "aux-moradia": {
       "google": 113.6,
-      "meta": 1416.55,
+      "meta": 1467.6,
       "leads_novos": 24,
-      "ganhos": 3,
-      "valor_ganhos": 9172.0,
+      "ganhos": 4,
+      "valor_ganhos": 13162.0,
       "orcamento_diario_google": 38.0,
       "orcamento_diario_meta": 759.8,
       "orcamento_diario": 797.8
     },
     "fies": {
       "google": 114.36,
-      "meta": 1003.29,
+      "meta": 1029.78,
       "leads_novos": 23,
       "ganhos": 2,
       "valor_ganhos": 5181.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 11.04,
+      "meta": 11.4,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 751.43,
+      "google": 769.3,
       "meta": 0.0,
       "leads_novos": 3,
       "ganhos": 0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 58.17,
+      "meta": 58.54,
       "leads_novos": 0,
       "ganhos": 1,
       "valor_ganhos": 1791.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 14.42,
+      "meta": 14.44,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -71,9 +71,9 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 2649.45,
+      "google": 2665.21,
       "meta": 0.0,
-      "leads_novos": 58,
+      "leads_novos": 59,
       "ganhos": 6,
       "valor_ganhos": 19312.0,
       "orcamento_diario_google": 1393.0,
@@ -91,7 +91,7 @@
       "orcamento_diario": 0.0
     },
     "seg-vida": {
-      "google": 175.91,
+      "google": 179.3,
       "meta": 0.0,
       "leads_novos": 0,
       "ganhos": 1,
@@ -101,7 +101,7 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 520.46,
+      "google": 538.15,
       "meta": 0.0,
       "leads_novos": 16,
       "ganhos": 0,
