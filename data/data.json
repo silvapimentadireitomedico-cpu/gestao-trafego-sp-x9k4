@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T02:19:05Z",
+  "atualizadoEm": "2026-12-04T03:19:01Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.6065,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 172.43,
-      "meta": 2178.7,
+      "meta": 2213.27,
       "leads_novos": 32,
       "ganhos": 4,
       "valor_ganhos": 13162.0,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 204.51,
-      "meta": 1567.96,
+      "meta": 1593.34,
       "leads_novos": 35,
       "ganhos": 3,
       "valor_ganhos": 10171.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 16.86,
+      "meta": 16.88,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 934.95,
+      "google": 951.94,
       "meta": 0.0,
       "leads_novos": 3,
       "ganhos": 0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 80.36,
+      "meta": 80.76,
       "leads_novos": 0,
       "ganhos": 1,
       "valor_ganhos": 1791.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 20.27,
+      "meta": 20.37,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -71,7 +71,7 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 3674.03,
+      "google": 3682.99,
       "meta": 0.0,
       "leads_novos": 73,
       "ganhos": 8,
@@ -101,7 +101,7 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 795.42,
+      "google": 807.26,
       "meta": 0.0,
       "leads_novos": 18,
       "ganhos": 0,
