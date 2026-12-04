@@ -1,7 +1,8 @@
 /**
  * Painel de orçamento v2 (04/12/2026), visual "premiação" aprovado pelo William.
- * Lê os MESMOS dados do painel da raiz: ../data/data.json (o servidor grava a cada 30 min)
- * e ../data/data-fechamento-AAAA-MM.json (mês anterior). A coleta não muda.
+ * Lê os MESMOS dados de sempre: data/data.json (o servidor grava a cada 30 min) e data/data-fechamento-AAAA-MM.json
+ * (mês anterior). A coleta não muda. Desde 04/12/2026 a RAIZ do site serve esta v2 (o index.html da raiz aponta para
+ * v2/painel.js) e /v2/ continua abrindo igual: a constante BASE acerta o caminho dos dados nos dois.
  *
  * Regras mantidas do script.js da raiz (não mudar uma sem mudar a outra enquanto as duas versões existirem):
  *  - Gastando = gasto ÷ dias passados; Pode = (orçamento − gasto) ÷ dias restantes (inclui hoje), é o TETO por dia;
@@ -36,6 +37,10 @@
   const FALLBACK_USD_BRL = 5.20;
   const MESES = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
   const TV = /[?&]tv=1/.test(location.search);
+  // aberto em /v2/ os dados ficam um nível acima; aberto na raiz (produção desde 04/12/2026), na mesma pasta
+  const BASE = /\/v2\/(index\.html)?$/.test(location.pathname) ? '../' : '';
+  // 04/12/2026: orçamento ausente, zero ou negativo conta como 'sem orçamento' (antes dava NaN na barra e no total)
+  const semOrc = (p) => !!p.semOrcamento || !(Number(p.orcamento) > 0);
 
   // ---------- regras (iguais às do ../script.js)
   function produtoAtivoNoMes(p, ano, mes /* 0-indexed */) {
@@ -46,7 +51,7 @@
     return false;
   }
   function totalOrcamentoNoMes(ano, mes) {
-    return PRODUTOS.filter((p) => produtoAtivoNoMes(p, ano, mes) && !p.semOrcamento).reduce((s, p) => s + p.orcamento, 0);
+    return PRODUTOS.filter((p) => produtoAtivoNoMes(p, ano, mes) && !semOrc(p)).reduce((s, p) => s + Number(p.orcamento), 0);
   }
   function statusDoConsumo(percAtual, percTempo) {
     const dif = percAtual - percTempo;
@@ -76,10 +81,10 @@
     if (m === 'anterior') {
       const ult = new Date(hoje.getFullYear(), hoje.getMonth(), 0);
       const mes = ult.getMonth(), ano = ult.getFullYear(), diasMes = ult.getDate();
-      return { modo: m, diaAtual: diasMes, diasMes, mes, ano, arquivo: '../data/data-fechamento-' + ano + '-' + String(mes + 1).padStart(2, '0') + '.json' };
+      return { modo: m, diaAtual: diasMes, diasMes, mes, ano, arquivo: BASE + 'data/data-fechamento-' + ano + '-' + String(mes + 1).padStart(2, '0') + '.json' };
     }
     return { modo: m, diaAtual: hoje.getDate(), diasMes: new Date(hoje.getFullYear(), hoje.getMonth() + 1, 0).getDate(),
-      mes: hoje.getMonth(), ano: hoje.getFullYear(), arquivo: '../data/data.json' };
+      mes: hoje.getMonth(), ano: hoje.getFullYear(), arquivo: BASE + 'data/data.json' };
   }
 
   async function lerJSON(url) {
@@ -148,19 +153,22 @@
     const meta = g.meta || 0, google = g.google || 0, gasto = meta + google;
     const base = { p, gasto, meta, google, leads: g.leads_novos || 0, ganhos: g.ganhos || 0, valorGanhos: g.valor_ganhos || 0,
       orcDiario: Number(g.orcamento_diario) || 0 };
-    if (p.semOrcamento) return Object.assign(base, { tipo: 'semOrcamento' });
+    if (semOrc(p)) return Object.assign(base, { tipo: 'semOrcamento' });
     if (p.encerrado) return Object.assign(base, { tipo: 'encerrado' });
     const perc = (gasto / p.orcamento) * 100;
     const ritmo = (per.diaAtual / per.diasMes) * 100;
     const status = statusDoConsumo(perc, ritmo);
-    const diasRestantes = per.diasMes - per.diaAtual + 1; // inclui hoje
+    // mês fechado não tem dia restante: sem 'Pode' nem ajuste (antes calculava como se faltasse 1 dia; 04/12/2026)
+    const diasRestantes = per.modo === 'anterior' ? 0 : per.diasMes - per.diaAtual + 1; // inclui hoje
     const diaria = diariaDisponivel(p.orcamento, gasto, diasRestantes);
     const gastoPorDia = per.diaAtual > 0 ? gasto / per.diaAtual : 0;
     const gastoIdeal = p.orcamento / per.diasMes;
     const gastoRatio = gastoIdeal > 0 ? gastoPorDia / gastoIdeal : 0;
     const gastandoCls = gastoRatio > 1.15 ? 'alert' : (gastoRatio > 1.05 ? 'warn' : '');
     let pode, ajTipo, ajValor;
-    if (diaria.estourou) {
+    if (per.modo === 'anterior') {
+      pode = null; ajTipo = 'fechado'; ajValor = 0;
+    } else if (diaria.estourou) {
       const cortar = Math.abs(diaria.dif) / diasRestantes;
       pode = -cortar; ajTipo = 'estourou'; ajValor = cortar + gastoPorDia;
     } else {
@@ -395,7 +403,7 @@
       const lista = [];
       ativos.filter((p) => p.escritorio === esc_).forEach((p) => {
         const g = gastos[p.id] || { meta: 0, google: 0 };
-        if (p.semOrcamento && !((g.meta || 0) + (g.google || 0))) return; // sem orçamento só aparece se gastou
+        if (semOrc(p) && !((g.meta || 0) + (g.google || 0))) return; // sem orçamento só aparece se gastou
         lista.push(calcularProduto(p, g, per));
       });
       const ordem = (c) => (c.tipo === 'normal' ? 0 : 1);
@@ -455,6 +463,7 @@
     if (window.__tvVisivel && Date.now() - ultRefresh > REFRESH_MS) { ultRefresh = Date.now(); carregar(); }
   });
 
+  window.__PAINEL_TESTE__ = { calcularProduto, periodo, totalOrcamentoNoMes, PRODUTOS }; // usado por v2/teste-painel-v2.js
   ultLarg = innerWidth;
   escala();
   carregar();
