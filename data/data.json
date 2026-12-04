@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T17:19:17Z",
+  "atualizadoEm": "2026-12-04T18:19:11Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.6934,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 180.14,
-      "meta": 2512.35,
+      "meta": 2571.3,
       "leads_novos": 35,
       "ganhos": 4,
       "valor_ganhos": 13162.0,
@@ -21,11 +21,11 @@
       "orcamento_diario": 827.8
     },
     "fies": {
-      "google": 239.62,
-      "meta": 1792.0,
+      "google": 277.41,
+      "meta": 1813.16,
       "leads_novos": 44,
-      "ganhos": 3,
-      "valor_ganhos": 10171.0,
+      "ganhos": 4,
+      "valor_ganhos": 12161.0,
       "orcamento_diario_google": 60.0,
       "orcamento_diario_meta": 520.58,
       "orcamento_diario": 580.58
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 1072.41,
+      "google": 1083.73,
       "meta": 0.0,
       "leads_novos": 5,
       "ganhos": 2,
@@ -52,8 +52,8 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 89.58,
-      "leads_novos": 0,
+      "meta": 89.66,
+      "leads_novos": 1,
       "ganhos": 1,
       "valor_ganhos": 1791.0,
       "orcamento_diario_google": 0.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 21.85,
+      "meta": 21.86,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -71,9 +71,9 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 4353.52,
+      "google": 4372.47,
       "meta": 0.0,
-      "leads_novos": 89,
+      "leads_novos": 91,
       "ganhos": 11,
       "valor_ganhos": 39136.5,
       "orcamento_diario_google": 1393.0,
@@ -91,7 +91,7 @@
       "orcamento_diario": 0.0
     },
     "seg-vida": {
-      "google": 212.62,
+      "google": 219.62,
       "meta": 0.0,
       "leads_novos": 0,
       "ganhos": 1,
@@ -101,7 +101,7 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 925.52,
+      "google": 940.02,
       "meta": 0.0,
       "leads_novos": 18,
       "ganhos": 0,
@@ -112,7 +112,7 @@
     },
     "nao-mapeado": {
       "google": 0.0,
-      "meta": -0.02,
+      "meta": 0.0,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -123,17 +123,7 @@
   },
   "mapa_gasto": {
     "versao_regras": "2026-10-09",
-    "nao_mapeado": [
-      {
-        "canal": "meta",
-        "conta": "act_320965166251046",
-        "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
-        "gasto_brl": -0.02
-      }
-    ],
-    "avisos": [
-      "meta act_320965166251046: total da conta 3998.01 x soma das campanhas 3998.03 (dif -0.02) -> diferença lançada em NÃO MAPEADO",
-      "NÃO MAPEADO: meta act_320965166251046 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ -0.02"
-    ]
+    "nao_mapeado": [],
+    "avisos": []
   }
 }
