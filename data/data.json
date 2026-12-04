@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T06:19:00Z",
+  "atualizadoEm": "2026-12-04T07:19:02Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.6065,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 172.43,
-      "meta": 2247.73,
+      "meta": 2250.62,
       "leads_novos": 32,
       "ganhos": 4,
       "valor_ganhos": 13162.0,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 216.59,
-      "meta": 1606.14,
+      "meta": 1608.19,
       "leads_novos": 35,
       "ganhos": 3,
       "valor_ganhos": 10171.0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 81.97,
+      "meta": 82.06,
       "leads_novos": 0,
       "ganhos": 1,
       "valor_ganhos": 1791.0,
@@ -101,7 +101,7 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 862.51,
+      "google": 830.95,
       "meta": 0.0,
       "leads_novos": 18,
       "ganhos": 0,
@@ -112,7 +112,7 @@
     },
     "nao-mapeado": {
       "google": 0.0,
-      "meta": 0.47,
+      "meta": -0.8,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -128,12 +128,12 @@
         "canal": "meta",
         "conta": "act_320965166251046",
         "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
-        "gasto_brl": 0.47
+        "gasto_brl": -0.8
       }
     ],
     "avisos": [
-      "meta act_320965166251046: total da conta 3578.32 x soma das campanhas 3577.85 (dif 0.47) -> diferença lançada em NÃO MAPEADO",
-      "NÃO MAPEADO: meta act_320965166251046 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 0.47"
+      "meta act_320965166251046: total da conta 3581.75 x soma das campanhas 3582.55 (dif -0.80) -> diferença lançada em NÃO MAPEADO",
+      "NÃO MAPEADO: meta act_320965166251046 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ -0.80"
     ]
   }
 }
