@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T05:19:04Z",
+  "atualizadoEm": "2026-12-06T06:19:02Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.6934,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 223.01,
-      "meta": 3710.49,
+      "meta": 3722.9,
       "leads_novos": 51,
       "ganhos": 5,
       "valor_ganhos": 17152.0,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 301.62,
-      "meta": 2648.9,
+      "meta": 2651.91,
       "leads_novos": 46,
       "ganhos": 6,
       "valor_ganhos": 18141.0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 103.02,
+      "meta": 103.34,
       "leads_novos": 1,
       "ganhos": 1,
       "valor_ganhos": 1791.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 24.78,
+      "meta": 24.79,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
