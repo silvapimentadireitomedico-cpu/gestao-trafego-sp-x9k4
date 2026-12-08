@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T20:19:00Z",
+  "atualizadoEm": "2026-12-08T21:19:04Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.7726,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 319.75,
-      "meta": 6091.85,
+      "meta": 6168.6,
       "leads_novos": 86,
       "ganhos": 8,
       "valor_ganhos": 24223.0,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 481.63,
-      "meta": 4443.91,
+      "meta": 4467.13,
       "leads_novos": 77,
       "ganhos": 7,
       "valor_ganhos": 23131.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 42.58,
+      "meta": 42.78,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 2057.94,
+      "google": 2059.37,
       "meta": 0.0,
       "leads_novos": 9,
       "ganhos": 3,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 201.63,
+      "meta": 201.93,
       "leads_novos": 1,
       "ganhos": 1,
       "valor_ganhos": 1791.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 49.94,
+      "meta": 49.96,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -71,7 +71,7 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 7037.21,
+      "google": 7141.59,
       "meta": 0.0,
       "leads_novos": 142,
       "ganhos": 15,
@@ -91,7 +91,7 @@
       "orcamento_diario": 0.0
     },
     "seg-vida": {
-      "google": 285.51,
+      "google": 288.51,
       "meta": 0.0,
       "leads_novos": 1,
       "ganhos": 1,
@@ -101,9 +101,9 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 1932.6,
+      "google": 1951.89,
       "meta": 0.0,
-      "leads_novos": 31,
+      "leads_novos": 32,
       "ganhos": 0,
       "valor_ganhos": 0.0,
       "orcamento_diario_google": 250.0,
@@ -111,8 +111,8 @@
       "orcamento_diario": 250.0
     },
     "nao-mapeado": {
-      "google": 8.66,
-      "meta": 18.01,
+      "google": 9.21,
+      "meta": 21.09,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -128,20 +128,28 @@
         "canal": "google",
         "conta": "1301598996",
         "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
-        "gasto_brl": 8.66
+        "gasto_brl": 9.21
       },
       {
         "canal": "meta",
         "conta": "act_320965166251046",
         "campanha": "Post do Instagram: O CFM reconheceu oficialmente...",
-        "gasto_brl": 18.01
+        "gasto_brl": 18.53
+      },
+      {
+        "canal": "meta",
+        "conta": "act_320965166251046",
+        "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
+        "gasto_brl": 2.56
       }
     ],
     "avisos": [
-      "google 6351554556: total da conta 2057.94 x soma das campanhas 2046.77 (dif 11.17) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 7331.37 x soma das campanhas 7322.71 (dif 8.66) -> diferença lançada em NÃO MAPEADO",
-      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 8.66",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 18.01"
+      "google 6351554556: total da conta 2059.37 x soma das campanhas 2046.77 (dif 12.60) -> diferença lançada em DIREITO MÉDICO",
+      "google 1301598996: total da conta 7439.30 x soma das campanhas 7430.09 (dif 9.21) -> diferença lançada em NÃO MAPEADO",
+      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 9.21",
+      "meta act_320965166251046: total da conta 9878.54 x soma das campanhas 9875.98 (dif 2.56) -> diferença lançada em NÃO MAPEADO",
+      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 18.53",
+      "NÃO MAPEADO: meta act_320965166251046 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 2.56"
     ]
   }
 }
