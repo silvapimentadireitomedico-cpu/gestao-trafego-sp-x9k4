@@ -235,7 +235,7 @@
   function htmlLinha(c, per, fechAnt) {
     const p = c.p;
     const inclui = p.inclui ? Object.entries(p.inclui).filter(([id]) => (c.partes || {})[id] > 0.5)
-      .map(([id, rot]) => ' · inclui ' + rot + ' ' + brl(c.partes[id])).join('') : '';
+      .map(([id, rot]) => '<br>inclui ' + rot + ' ' + brl(c.partes[id])).join('') : '';
     const sub = plural(c.leads, 'lead', 'leads') + ' · ' + plural(c.ganhos, 'contrato', 'contratos') + inclui;
     const badge = per.modo === 'corrente' && c.tipo === 'normal' ? badgeComparativo(c, fechAnt) : '';
     const nome = '<div class="nome"><b>' + esc(p.nome) + '</b><span>' + sub + '</span></div>';
