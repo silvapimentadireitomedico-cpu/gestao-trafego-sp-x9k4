@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- PRÉVIA Q106 (09/12/2026): só os 5 produtos reais com as metas de dezembro do FATOS verba.mensal (R$ 126 mil);
+     FIES soma a Suspensão e Seguro soma o Vida; o resto aparece como "fora do teto". Produção (raiz) intocada.
+     Trocar a produção: copiar previa-q106/painel.js por cima de v2/painel.js (ajustar o BASE) com o "pode" do William. -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>Orçamento do mês · Tráfego SP e MG (prévia)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300;1,9..144,500&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../v2/painel.css?v=20261204b">
+</head>
+<body>
+<video class="keepalive" src="../keepalive.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
+<div id="palco">
+  <div id="alerta" class="alerta" hidden></div>
+
+  <header class="cab">
+    <div class="marca">
+      <img src="../v2/logo-sp-mg.png" alt="Silva Pimenta e Magalhães Gomes Advogados">
+      <div class="sep"></div>
+      <div class="titulo">
+        <span class="mono rot">PAINEL · TRÁFEGO E ORÇAMENTO</span>
+        <h1>Orçamento do <em>mês</em></h1>
+      </div>
+    </div>
+    <div class="cab-dir">
+      <div class="cab-linha">
+        <span class="mono vivo" id="vivo"><i></i><span id="atualizado">CARREGANDO</span></span>
+        <span class="periodo" id="periodo">&nbsp;</span>
+      </div>
+      <div class="alternador" role="group" aria-label="Período">
+        <button type="button" id="btnCorrente" class="on">Mês corrente</button>
+        <button type="button" id="btnAnterior">Mês anterior</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="faixa">
+    <div class="total">
+      <div class="grande"><b id="totalGasto">R$ 0</b><span id="totalDe">investidos<br>de R$ 0</span></div>
+      <div class="barra-total"><i id="totalFill"></i><s id="totalRitmo"></s></div>
+      <span class="mono legenda-barra" id="totalLegenda">&nbsp;</span>
+    </div>
+    <div class="num"><small id="projRot">PROJEÇÃO DO MÊS</small><b id="proj">R$ 0</b><span class="sub" id="projSub"></span></div>
+    <div class="num"><small id="podeRot">PODE GASTAR POR DIA</small><b id="podeDia">R$ 0</b><span class="sub" id="podeSub"></span></div>
+    <div class="plataformas">
+      <small>ONDE FOI O DINHEIRO</small>
+      <div class="split"><div id="splitMeta" class="meta">Meta</div><div id="splitGoogle" class="google">Google</div></div>
+      <span class="sub" id="splitTxt">&nbsp;</span>
+    </div>
+  </section>
+
+  <main class="colunas">
+    <section class="grupo">
+      <div class="grupo-cab"><h2>Silva Pimenta <em>· médico</em></h2><span class="mono" id="subSilva"></span></div>
+      <div id="listaSilva" class="lista"></div>
+    </section>
+    <section class="grupo">
+      <div class="grupo-cab"><h2>Magalhães Gomes <em>· seguros</em></h2><span class="mono" id="subMagalhaes"></span></div>
+      <div id="listaMagalhaes" class="lista"></div>
+      <div class="podio-caixa">
+        <span class="mono rot" id="podioTit">PÓDIO DO MÊS · QUEM MAIS TROUXE CONTRATO</span>
+        <div class="podio" id="podio"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="destaques">
+    <div class="mono rot">DESTAQUES</div>
+    <div class="janela"><div class="fita" id="fita"></div></div>
+  </footer>
+</div>
+<script src="painel.js?v=q106"></script>
+</body>
+</html>
