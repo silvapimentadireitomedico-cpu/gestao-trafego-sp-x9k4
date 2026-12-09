@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T23:19:03Z",
+  "atualizadoEm": "2026-12-09T00:19:00Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.7726,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 327.28,
-      "meta": 6246.45,
+      "meta": 6287.6,
       "leads_novos": 86,
       "ganhos": 8,
       "valor_ganhos": 24223.0,
@@ -21,8 +21,8 @@
       "orcamento_diario": 827.8
     },
     "fies": {
-      "google": 481.63,
-      "meta": 4528.13,
+      "google": 493.59,
+      "meta": 4562.35,
       "leads_novos": 77,
       "ganhos": 7,
       "valor_ganhos": 23131.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 43.01,
+      "meta": 44.77,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 2073.28,
+      "google": 2073.38,
       "meta": 0.0,
       "leads_novos": 9,
       "ganhos": 3,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 202.26,
+      "meta": 202.83,
       "leads_novos": 1,
       "ganhos": 1,
       "valor_ganhos": 1791.0,
@@ -71,7 +71,7 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 7322.25,
+      "google": 7362.03,
       "meta": 0.0,
       "leads_novos": 144,
       "ganhos": 15,
@@ -101,9 +101,9 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 1985.98,
+      "google": 2011.24,
       "meta": 0.0,
-      "leads_novos": 32,
+      "leads_novos": 33,
       "ganhos": 0,
       "valor_ganhos": 0.0,
       "orcamento_diario_google": 250.0,
@@ -111,8 +111,8 @@
       "orcamento_diario": 250.0
     },
     "nao-mapeado": {
-      "google": 9.79,
-      "meta": 22.13,
+      "google": 11.5,
+      "meta": 22.71,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -128,28 +128,28 @@
         "canal": "google",
         "conta": "1301598996",
         "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
-        "gasto_brl": 9.79
+        "gasto_brl": 11.5
       },
       {
         "canal": "meta",
         "conta": "act_320965166251046",
         "campanha": "Post do Instagram: O CFM reconheceu oficialmente...",
-        "gasto_brl": 20.38
+        "gasto_brl": 21.48
       },
       {
         "canal": "meta",
         "conta": "act_320965166251046",
         "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
-        "gasto_brl": 1.75
+        "gasto_brl": 1.23
       }
     ],
     "avisos": [
-      "google 6351554556: total da conta 2073.28 x soma das campanhas 2059.86 (dif 13.42) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 7620.55 x soma das campanhas 7610.76 (dif 9.79) -> diferença lançada em NÃO MAPEADO",
-      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 9.79",
-      "meta act_320965166251046: total da conta 10001.74 x soma das campanhas 9999.99 (dif 1.75) -> diferença lançada em NÃO MAPEADO",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 20.38",
-      "NÃO MAPEADO: meta act_320965166251046 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 1.75"
+      "google 6351554556: total da conta 2073.38 x soma das campanhas 2059.86 (dif 13.52) -> diferença lançada em DIREITO MÉDICO",
+      "google 1301598996: total da conta 7662.04 x soma das campanhas 7650.54 (dif 11.50) -> diferença lançada em NÃO MAPEADO",
+      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 11.50",
+      "meta act_320965166251046: total da conta 10068.82 x soma das campanhas 10067.59 (dif 1.23) -> diferença lançada em NÃO MAPEADO",
+      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 21.48",
+      "NÃO MAPEADO: meta act_320965166251046 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 1.23"
     ]
   }
 }
