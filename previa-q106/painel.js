@@ -40,7 +40,7 @@
   // YouTube, gasto sem produto) não tem linha: aparece como "fora do teto", fora do total do teto, sem sumir.
   const PRODUTOS_DESDE_2026_12 = [
     { id: 'aux-moradia',    escritorio: 'silva',     nome: 'Auxílio Moradia', orcamento: 32000, plats: ['meta', 'google'] },
-    { id: 'fies',           escritorio: 'silva',     nome: 'FIES',            orcamento: 35000, plats: ['meta', 'google'], ids: ['fies', 'fies-suspensao'], inclui: { 'fies-suspensao': 'Suspensão' } },
+    { id: 'fies',           escritorio: 'silva',     nome: 'FIES',            orcamento: 35000, plats: ['meta', 'google'], ids: ['fies'] },
     { id: 'direito-medico', escritorio: 'silva',     nome: 'Direito Médico',  orcamento: 15000, plats: ['meta', 'google'] },
     { id: 'seguro',         escritorio: 'magalhaes', nome: 'Seguro',          orcamento: 32000, plats: ['meta', 'google'], ids: ['seguro', 'seg-vida'], inclui: { 'seg-vida': 'Vida' } },
     { id: 'erro-medico',    escritorio: 'magalhaes', nome: 'Paciente',        orcamento: 12000, plats: ['meta', 'google'] }

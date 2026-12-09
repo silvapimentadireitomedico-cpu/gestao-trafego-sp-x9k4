@@ -16,8 +16,9 @@
 (function () {
   'use strict';
 
-  // ORÇAMENTOS (fonte: clientes/silva-pimenta/_contexto/orcamento.md). Cópia do array PRODUTOS do ../script.js.
-  const PRODUTOS = [
+  // ORÇAMENTOS ATÉ NOVEMBRO/2026 (fonte antiga: clientes/silva-pimenta/_contexto/orcamento.md; cópia do PRODUTOS do ../script.js).
+  // Ficam para o "mês anterior" e o histórico continuarem com a meta que valia na época.
+  const PRODUTOS_ATE_2026_11 = [
     // Silva Pimenta
     { id: 'aux-moradia',    escritorio: 'silva',     nome: 'Auxílio Moradia', orcamento: 22252.40, plats: ['meta', 'google'] },
     { id: 'fies',           escritorio: 'silva',     nome: 'FIES',            orcamento: 26157.60, plats: ['meta', 'google'] },
@@ -33,12 +34,44 @@
     { id: 'erro-medico',    escritorio: 'magalhaes', nome: 'Erro Médico',     orcamento: 15000.00, plats: ['meta', 'google'] }
   ];
 
+  // ORÇAMENTOS DESDE DEZEMBRO/2026 (Q106, reunião de marketing de 09/12/2026). Fonte única: FATOS do SP, id verba.mensal
+  // (clientes/silva-pimenta/_contexto/FATOS.md): R$ 126 mil = Seguro 32 + FIES 35 + Auxílio 32 + Direito Médico 15 + Paciente 12.
+  // Só os produtos reais. FIES soma a Suspensão e Seguro soma o Seguro de Vida (ids). O resto (INSS, PROVAB, Mais Médicos,
+  // YouTube, gasto sem produto) não tem linha: aparece como "fora do teto", fora do total do teto, sem sumir.
+  const PRODUTOS_DESDE_2026_12 = [
+    { id: 'aux-moradia',    escritorio: 'silva',     nome: 'Auxílio Moradia', orcamento: 32000, plats: ['meta', 'google'] },
+    { id: 'fies',           escritorio: 'silva',     nome: 'FIES',            orcamento: 35000, plats: ['meta', 'google'], ids: ['fies'] },
+    { id: 'direito-medico', escritorio: 'silva',     nome: 'Direito Médico',  orcamento: 15000, plats: ['meta', 'google'] },
+    { id: 'seguro',         escritorio: 'magalhaes', nome: 'Seguro',          orcamento: 32000, plats: ['meta', 'google'], ids: ['seguro', 'seg-vida'], inclui: { 'seg-vida': 'Vida' } },
+    { id: 'erro-medico',    escritorio: 'magalhaes', nome: 'Paciente',        orcamento: 12000, plats: ['meta', 'google'] }
+  ];
+  const NOMES_FORA = { inss: 'INSS', provab: 'PROVAB', 'livre-ir': 'Livre IR', 'mais-medicos': 'Mais Médicos', 'fies-suspensao': 'FIES Suspensão',
+    'seg-vida': 'Seguro de Vida', youtube: 'YouTube', 'nao-mapeado': 'sem produto' };
+  function configDoMes(ano, mes /* 0-indexed */) {
+    const novo = ano > 2026 || (ano === 2026 && mes >= 11);
+    return novo ? { lista: PRODUTOS_DESDE_2026_12, foraNoTotal: false } : { lista: PRODUTOS_ATE_2026_11, foraNoTotal: true };
+  }
+  let PRODUTOS = PRODUTOS_ATE_2026_11;
+  let FORA_NO_TOTAL = true;
+  const idsDe = (p) => p.ids || [p.id];
+  // soma os campos de todos os ids do produto (FIES + Suspensão, Seguro + Vida)
+  function gastoDoProduto(p, gastos) {
+    const out = { meta: 0, google: 0, leads_novos: 0, ganhos: 0, valor_ganhos: 0, orcamento_diario: 0, orcamento_diario_google: 0, orcamento_diario_meta: 0, partes: {} };
+    idsDe(p).forEach((id) => {
+      const g = (gastos || {})[id]; if (!g) return;
+      Object.keys(out).forEach((k) => { if (k !== 'partes') out[k] += Number(g[k]) || 0; });
+      out.partes[id] = (Number(g.meta) || 0) + (Number(g.google) || 0);
+    });
+    return out;
+  }
+  const produtoDoId = (id) => PRODUTOS.find((x) => idsDe(x).includes(id));
+
   const REFRESH_MS = 5 * 60 * 1000;
   const FALLBACK_USD_BRL = 5.20;
   const MESES = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
   const TV = /[?&]tv=1/.test(location.search);
   // aberto em /v2/ os dados ficam um nível acima; aberto na raiz (produção desde 04/12/2026), na mesma pasta
-  const BASE = /\/v2\/(index\.html)?$/.test(location.pathname) ? '../' : '';
+  const BASE = /\/(v2|previa-q106)\/(index\.html)?$/.test(location.pathname) ? '../' : '';
   // 04/12/2026: orçamento ausente, zero ou negativo conta como 'sem orçamento' (antes dava NaN na barra e no total)
   const semOrc = (p) => !!p.semOrcamento || !(Number(p.orcamento) > 0);
 
@@ -131,7 +164,7 @@
     const gS = [], mS = [];
     Object.entries((dados && dados.gastos) || {}).forEach(([id, g]) => {
       if (!idsAtivos.has(id)) return;
-      const prod = PRODUTOS.find((x) => x.id === id);
+      const prod = produtoDoId(id);
       const nome = prod ? prod.nome : id;
       if ((g.orcamento_diario_google || 0) > 0 && (g.google || 0) === 0) gS.push(nome);
       if ((g.orcamento_diario_meta || 0) > 0 && (g.meta || 0) === 0) mS.push(nome);
@@ -152,7 +185,7 @@
   function calcularProduto(p, g, per) {
     const meta = g.meta || 0, google = g.google || 0, gasto = meta + google;
     const base = { p, gasto, meta, google, leads: g.leads_novos || 0, ganhos: g.ganhos || 0, valorGanhos: g.valor_ganhos || 0,
-      orcDiario: Number(g.orcamento_diario) || 0 };
+      orcDiario: Number(g.orcamento_diario) || 0, partes: g.partes || {} };
     if (semOrc(p)) return Object.assign(base, { tipo: 'semOrcamento' });
     if (p.encerrado) return Object.assign(base, { tipo: 'encerrado' });
     const perc = (gasto / p.orcamento) * 100;
@@ -188,7 +221,7 @@
     if (!fechAnt || !fechAnt.gastos) return '';
     const hoje = new Date();
     const diasMesAnt = fechAnt.diasMes || new Date(hoje.getFullYear(), hoje.getMonth(), 0).getDate();
-    const ant = fechAnt.gastos[c.p.id] || { meta: 0, google: 0 };
+    const ant = gastoDoProduto(c.p, fechAnt.gastos);
     const proRata = (((ant.meta || 0) + (ant.google || 0)) / diasMesAnt) * hoje.getDate();
     if (proRata < 1) return '';
     const delta = ((c.gasto - proRata) / proRata) * 100;
@@ -201,7 +234,9 @@
 
   function htmlLinha(c, per, fechAnt) {
     const p = c.p;
-    const sub = plural(c.leads, 'lead', 'leads') + ' · ' + plural(c.ganhos, 'contrato', 'contratos');
+    const inclui = p.inclui ? Object.entries(p.inclui).filter(([id]) => (c.partes || {})[id] > 0.5)
+      .map(([id, rot]) => '<br>inclui ' + rot + ' ' + brl(c.partes[id])).join('') : '';
+    const sub = plural(c.leads, 'lead', 'leads') + ' · ' + plural(c.ganhos, 'contrato', 'contratos') + inclui;
     const badge = per.modo === 'corrente' && c.tipo === 'normal' ? badgeComparativo(c, fechAnt) : '';
     const nome = '<div class="nome"><b>' + esc(p.nome) + '</b><span>' + sub + '</span></div>';
     if (c.tipo === 'semOrcamento' || c.tipo === 'encerrado') {
@@ -319,14 +354,21 @@
     const fechAnt = per.modo === 'corrente' ? await fechamentoAnterior() : null;
     const { taxa, fonte } = await taxaUSD(dados);
 
+    const cfg = configDoMes(per.ano, per.mes);
+    PRODUTOS = cfg.lista; FORA_NO_TOTAL = cfg.foraNoTotal;
     const ativos = PRODUTOS.filter((p) => produtoAtivoNoMes(p, per.ano, per.mes));
-    const idsAtivos = new Set(ativos.map((p) => p.id));
-    let totalMeta = 0, totalGoogle = 0;
+    const idsAtivos = new Set([].concat.apply([], ativos.map(idsDe)));
+    // Meta x Google: todo o dinheiro do mês. Total do teto: só os produtos da lista (desde 12/2026); o resto vira "fora do teto".
+    let totalMeta = 0, totalGoogle = 0, gastoTeto = 0, gastoFora = 0;
+    const foraItens = [];
     Object.entries(gastos).forEach(([id, g]) => {
-      if (!idsAtivos.has(id) && id !== 'nao-mapeado') return; // nao-mapeado entra no total, nunca some
+      const v = (g.meta || 0) + (g.google || 0);
       totalMeta += g.meta || 0; totalGoogle += g.google || 0;
+      if (idsAtivos.has(id)) gastoTeto += v;
+      else { gastoFora += v; if (v > 0.5) foraItens.push(NOMES_FORA[id] || id); }
     });
-    const gastoTotal = totalMeta + totalGoogle;
+    // até 11/2026 o painel somava o gasto sem produto no total (regra antiga): o mês anterior continua igual
+    const gastoTotal = FORA_NO_TOTAL ? gastoTeto + gastoFora : gastoTeto;
     const orcTotal = totalOrcamentoNoMes(per.ano, per.mes);
     const percTotal = orcTotal > 0 ? (gastoTotal / orcTotal) * 100 : 0;
     const ritmo = (per.diaAtual / per.diasMes) * 100;
@@ -361,7 +403,8 @@
     $('totalRitmo').style.left = Math.min(ritmo, 100) + '%';
     $('totalLegenda').textContent = per.modo === 'anterior'
       ? pct(percTotal).toUpperCase() + ' DO ORÇAMENTO USADO NO MÊS'
-      : pct(percTotal) + ' USADO · RITMO DO MÊS ' + pct(ritmo) + ' (TRAÇO BRANCO)';
+      : pct(percTotal) + ' USADO · RITMO DO MÊS ' + pct(ritmo) + ' (TRAÇO BRANCO)' +
+        (!FORA_NO_TOTAL && gastoFora > 0.5 ? ' · ' + brl(gastoFora).toUpperCase() + ' FORA DO TETO' : '');
     const numProj = $('proj').parentElement, numPode = $('podeDia').parentElement;
     numProj.className = 'num'; numPode.className = 'num';
     if (per.modo === 'anterior') {
@@ -402,7 +445,7 @@
     ['silva', 'magalhaes'].forEach((esc_) => {
       const lista = [];
       ativos.filter((p) => p.escritorio === esc_).forEach((p) => {
-        const g = gastos[p.id] || { meta: 0, google: 0 };
+        const g = gastoDoProduto(p, gastos);
         if (semOrc(p) && !((g.meta || 0) + (g.google || 0))) return; // sem orçamento só aparece se gastou
         lista.push(calcularProduto(p, g, per));
       });
@@ -422,13 +465,14 @@
 
     // destaques
     const naoMap = gastos['nao-mapeado'] ? (gastos['nao-mapeado'].meta || 0) + (gastos['nao-mapeado'].google || 0) : 0;
-    let itens = destaques(calcs, { gasto: gastoTotal, orcamento: orcTotal, proj, perc: percTotal }, per, fechAnt, naoMap);
+    let itens = destaques(calcs, { gasto: gastoTotal, orcamento: orcTotal, proj, perc: percTotal }, per, fechAnt, FORA_NO_TOTAL ? naoMap : 0);
+    if (!FORA_NO_TOTAL && gastoFora > 0.5) itens.push(['', brl(gastoFora) + ' fora do teto (' + foraItens.join(', ') + '), fora do total']);
     if (erro) itens = [['alert', 'Erro ao carregar os dados (' + erro + ')']];
     montarFita(itens);
 
     mostrarAlertas(erro ? ['Não consegui carregar o arquivo de dados (' + erro + ').'] : detectarProblemas(dados, idsAtivos, per.modo));
     escala();
-    window.__painel = { gastoTotal, totalMeta, totalGoogle, orcTotal, calcs: calcs.map((c) => ({ id: c.p.id, gasto: c.gasto, ajTipo: c.ajTipo, ajValor: c.ajValor, pode: c.pode, gastoPorDia: c.gastoPorDia })) };
+    window.__painel = { gastoTotal, gastoFora, foraItens, totalMeta, totalGoogle, orcTotal, calcs: calcs.map((c) => ({ id: c.p.id, gasto: c.gasto, ajTipo: c.ajTipo, ajValor: c.ajValor, pode: c.pode, gastoPorDia: c.gastoPorDia })) };
   }
 
   // ---------- escala: TV e computador num palco fixo; celular em página normal
