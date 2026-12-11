@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T05:19:05Z",
+  "atualizadoEm": "2026-12-11T06:19:03Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.7344,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 347.28,
-      "meta": 7976.59,
+      "meta": 7985.29,
       "leads_novos": 111,
       "ganhos": 11,
       "valor_ganhos": 30695.0,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 620.77,
-      "meta": 6086.26,
+      "meta": 6090.14,
       "leads_novos": 98,
       "ganhos": 10,
       "valor_ganhos": 33904.0,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 2908.71,
+      "google": 2908.74,
       "meta": 0.0,
       "leads_novos": 12,
       "ganhos": 3,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 252.83,
+      "meta": 252.87,
       "leads_novos": 1,
       "ganhos": 1,
       "valor_ganhos": 1791.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 63.25,
+      "meta": 63.26,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -71,7 +71,7 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 9469.4,
+      "google": 9472.83,
       "meta": 0.0,
       "leads_novos": 183,
       "ganhos": 17,
@@ -111,8 +111,8 @@
       "orcamento_diario": 325.0
     },
     "nao-mapeado": {
-      "google": 32.13,
-      "meta": 43.55,
+      "google": 32.16,
+      "meta": 43.6,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -128,20 +128,28 @@
         "canal": "google",
         "conta": "1301598996",
         "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
-        "gasto_brl": 32.13
+        "gasto_brl": 32.16
       },
       {
         "canal": "meta",
         "conta": "act_320965166251046",
         "campanha": "Post do Instagram: O CFM reconheceu oficialmente...",
-        "gasto_brl": 43.55
+        "gasto_brl": 43.62
+      },
+      {
+        "canal": "meta",
+        "conta": "act_320965166251046",
+        "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
+        "gasto_brl": -0.02
       }
     ],
     "avisos": [
-      "google 6351554556: total da conta 2908.71 x soma das campanhas 2875.39 (dif 33.32) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 9867.12 x soma das campanhas 9834.99 (dif 32.13) -> diferença lançada em NÃO MAPEADO",
-      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 32.13",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 43.55"
+      "google 6351554556: total da conta 2908.74 x soma das campanhas 2875.39 (dif 33.35) -> diferença lançada em DIREITO MÉDICO",
+      "google 1301598996: total da conta 9870.58 x soma das campanhas 9838.42 (dif 32.16) -> diferença lançada em NÃO MAPEADO",
+      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 32.16",
+      "meta act_320965166251046: total da conta 12992.56 x soma das campanhas 12992.58 (dif -0.02) -> diferença lançada em NÃO MAPEADO",
+      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 43.62",
+      "NÃO MAPEADO: meta act_320965166251046 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ -0.02"
     ]
   }
 }
