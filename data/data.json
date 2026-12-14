@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T09:19:04Z",
+  "atualizadoEm": "2026-12-14T10:19:28Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.7407,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 3627.31,
+      "google": 3627.72,
       "meta": 0.0,
       "leads_novos": 12,
       "ganhos": 3,
@@ -71,7 +71,7 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 10483.79,
+      "google": 10509.64,
       "meta": 0.0,
       "leads_novos": 195,
       "ganhos": 18,
@@ -111,7 +111,7 @@
       "orcamento_diario": 325.0
     },
     "nao-mapeado": {
-      "google": 62.14,
+      "google": 62.19,
       "meta": 72.46,
       "leads_novos": 0,
       "ganhos": 0,
@@ -128,7 +128,7 @@
         "canal": "google",
         "conta": "1301598996",
         "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
-        "gasto_brl": 62.14
+        "gasto_brl": 62.19
       },
       {
         "canal": "meta",
@@ -138,9 +138,9 @@
       }
     ],
     "avisos": [
-      "google 6351554556: total da conta 3627.31 x soma das campanhas 3565.06 (dif 62.25) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 10939.86 x soma das campanhas 10877.72 (dif 62.14) -> diferença lançada em NÃO MAPEADO",
-      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 62.14",
+      "google 6351554556: total da conta 3627.72 x soma das campanhas 3565.06 (dif 62.66) -> diferença lançada em DIREITO MÉDICO",
+      "google 1301598996: total da conta 10965.76 x soma das campanhas 10903.57 (dif 62.19) -> diferença lançada em NÃO MAPEADO",
+      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 62.19",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 72.46"
     ]
   }
