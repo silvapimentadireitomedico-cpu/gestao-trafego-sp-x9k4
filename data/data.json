@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T11:19:27Z",
+  "atualizadoEm": "2026-12-14T12:19:14Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.7407,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 418.03,
-      "meta": 10615.25,
+      "meta": 10618.09,
       "leads_novos": 134,
       "ganhos": 13,
       "valor_ganhos": 37276.0,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 826.41,
-      "meta": 8160.59,
+      "meta": 8165.06,
       "leads_novos": 111,
       "ganhos": 10,
       "valor_ganhos": 33904.0,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 3627.77,
+      "google": 3628.04,
       "meta": 0.0,
       "leads_novos": 12,
       "ganhos": 3,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 292.69,
+      "meta": 292.76,
       "leads_novos": 2,
       "ganhos": 1,
       "valor_ganhos": 1791.0,
@@ -71,7 +71,7 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 10563.26,
+      "google": 10578.99,
       "meta": 0.0,
       "leads_novos": 195,
       "ganhos": 18,
@@ -112,7 +112,7 @@
     },
     "nao-mapeado": {
       "google": 63.06,
-      "meta": 72.46,
+      "meta": 72.48,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -134,14 +134,14 @@
         "canal": "meta",
         "conta": "act_320965166251046",
         "campanha": "Post do Instagram: O CFM reconheceu oficialmente...",
-        "gasto_brl": 72.46
+        "gasto_brl": 72.48
       }
     ],
     "avisos": [
-      "google 6351554556: total da conta 3627.77 x soma das campanhas 3565.06 (dif 62.71) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 11020.25 x soma das campanhas 10957.19 (dif 63.06) -> diferença lançada em NÃO MAPEADO",
+      "google 6351554556: total da conta 3628.04 x soma das campanhas 3565.06 (dif 62.98) -> diferença lançada em DIREITO MÉDICO",
+      "google 1301598996: total da conta 11035.98 x soma das campanhas 10972.92 (dif 63.06) -> diferença lançada em NÃO MAPEADO",
       "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 63.06",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 72.46"
+      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 72.48"
     ]
   }
 }
