@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T05:19:18Z",
+  "atualizadoEm": "2026-12-14T06:19:23Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.7407,
@@ -21,7 +21,7 @@
       "orcamento_diario": 893.84
     },
     "fies": {
-      "google": 804.07,
+      "google": 826.41,
       "meta": 8151.3,
       "leads_novos": 111,
       "ganhos": 10,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 3627.83,
+      "google": 3626.92,
       "meta": 0.0,
       "leads_novos": 12,
       "ganhos": 3,
@@ -132,7 +132,7 @@
       }
     ],
     "avisos": [
-      "google 6351554556: total da conta 3627.83 x soma das campanhas 3566.29 (dif 61.54) -> diferença lançada em DIREITO MÉDICO",
+      "google 6351554556: total da conta 3626.92 x soma das campanhas 3565.06 (dif 61.86) -> diferença lançada em DIREITO MÉDICO",
       "google 1301598996: total da conta 10906.57 x soma das campanhas 10844.50 (dif 62.07) -> diferença lançada em NÃO MAPEADO",
       "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 62.07"
     ]
