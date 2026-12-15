@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T13:19:20Z",
+  "atualizadoEm": "2026-12-15T14:19:19Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.7686,
@@ -12,8 +12,8 @@
   "gastos": {
     "aux-moradia": {
       "google": 482.24,
-      "meta": 11655.85,
-      "leads_novos": 145,
+      "meta": 11702.02,
+      "leads_novos": 146,
       "ganhos": 15,
       "valor_ganhos": 42658.0,
       "orcamento_diario_google": 38.0,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 894.21,
-      "meta": 9030.65,
+      "meta": 9078.29,
       "leads_novos": 138,
       "ganhos": 12,
       "valor_ganhos": 42886.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 81.96,
+      "meta": 82.0,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -43,7 +43,7 @@
     "direito-medico": {
       "google": 3973.02,
       "meta": 0.0,
-      "leads_novos": 15,
+      "leads_novos": 17,
       "ganhos": 4,
       "valor_ganhos": 16278.0,
       "orcamento_diario_google": 377.0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 342.52,
+      "meta": 346.61,
       "leads_novos": 3,
       "ganhos": 1,
       "valor_ganhos": 1791.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 82.61,
+      "meta": 83.37,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -71,9 +71,9 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 11725.24,
+      "google": 11997.01,
       "meta": 0.0,
-      "leads_novos": 215,
+      "leads_novos": 216,
       "ganhos": 18,
       "valor_ganhos": 63637.5,
       "orcamento_diario_google": 1362.0,
@@ -91,7 +91,7 @@
       "orcamento_diario": 0.0
     },
     "seg-vida": {
-      "google": 430.37,
+      "google": 464.19,
       "meta": 0.0,
       "leads_novos": 7,
       "ganhos": 4,
@@ -111,8 +111,8 @@
       "orcamento_diario": 325.0
     },
     "nao-mapeado": {
-      "google": 72.09,
-      "meta": 81.78,
+      "google": 72.45,
+      "meta": 82.3,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -128,20 +128,20 @@
         "canal": "google",
         "conta": "1301598996",
         "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
-        "gasto_brl": 72.09
+        "gasto_brl": 72.45
       },
       {
         "canal": "meta",
         "conta": "act_320965166251046",
         "campanha": "Post do Instagram: O CFM reconheceu oficialmente...",
-        "gasto_brl": 81.78
+        "gasto_brl": 82.3
       }
     ],
     "avisos": [
       "google 6351554556: total da conta 3973.02 x soma das campanhas 3901.51 (dif 71.51) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 12227.70 x soma das campanhas 12155.61 (dif 72.09) -> diferença lançada em NÃO MAPEADO",
-      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 72.09",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 81.78"
+      "google 1301598996: total da conta 12533.65 x soma das campanhas 12461.20 (dif 72.45) -> diferença lançada em NÃO MAPEADO",
+      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 72.45",
+      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 82.30"
     ]
   }
 }
