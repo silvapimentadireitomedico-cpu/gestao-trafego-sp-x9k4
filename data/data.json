@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T13:19:10Z",
+  "atualizadoEm": "2026-12-16T14:19:12Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.7868,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 527.03,
-      "meta": 12697.79,
+      "meta": 12739.87,
       "leads_novos": 155,
       "ganhos": 16,
       "valor_ganhos": 45648.0,
@@ -22,8 +22,8 @@
     },
     "fies": {
       "google": 949.89,
-      "meta": 10227.76,
-      "leads_novos": 142,
+      "meta": 10279.29,
+      "leads_novos": 143,
       "ganhos": 14,
       "valor_ganhos": 51868.0,
       "orcamento_diario_google": 60.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 88.34,
+      "meta": 88.82,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 4465.07,
+      "google": 4554.11,
       "meta": 0.0,
       "leads_novos": 17,
       "ganhos": 5,
@@ -52,8 +52,8 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 372.95,
-      "leads_novos": 5,
+      "meta": 376.17,
+      "leads_novos": 6,
       "ganhos": 2,
       "valor_ganhos": 4032.0,
       "orcamento_diario_google": 0.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 92.15,
+      "meta": 92.34,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -71,9 +71,9 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 13131.27,
+      "google": 13264.09,
       "meta": 0.0,
-      "leads_novos": 246,
+      "leads_novos": 244,
       "ganhos": 20,
       "valor_ganhos": 70617.5,
       "orcamento_diario_google": 1362.0,
@@ -101,7 +101,7 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 3137.77,
+      "google": 3149.97,
       "meta": 0.0,
       "leads_novos": 43,
       "ganhos": 0,
@@ -111,8 +111,8 @@
       "orcamento_diario": 325.0
     },
     "nao-mapeado": {
-      "google": 82.77,
-      "meta": 88.96,
+      "google": 82.79,
+      "meta": 87.8,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -128,20 +128,28 @@
         "canal": "google",
         "conta": "1301598996",
         "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
-        "gasto_brl": 82.77
+        "gasto_brl": 82.79
       },
       {
         "canal": "meta",
         "conta": "act_320965166251046",
         "campanha": "Post do Instagram: O CFM reconheceu oficialmente...",
-        "gasto_brl": 88.96
+        "gasto_brl": 89.2
+      },
+      {
+        "canal": "meta",
+        "conta": "act_320965166251046",
+        "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
+        "gasto_brl": -1.4
       }
     ],
     "avisos": [
-      "google 6351554556: total da conta 4465.07 x soma das campanhas 4381.82 (dif 83.25) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 13741.14 x soma das campanhas 13658.36 (dif 82.77) -> diferença lançada em NÃO MAPEADO",
-      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 82.77",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 88.96"
+      "google 6351554556: total da conta 4554.11 x soma das campanhas 4470.67 (dif 83.44) -> diferença lançada em DIREITO MÉDICO",
+      "google 1301598996: total da conta 13873.98 x soma das campanhas 13791.19 (dif 82.79) -> diferença lançada em NÃO MAPEADO",
+      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 82.79",
+      "meta act_320965166251046: total da conta 21103.28 x soma das campanhas 21104.68 (dif -1.40) -> diferença lançada em NÃO MAPEADO",
+      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 89.20",
+      "NÃO MAPEADO: meta act_320965166251046 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ -1.40"
     ]
   }
 }
