@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T22:19:15Z",
+  "atualizadoEm": "2026-12-17T23:19:13Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.7256,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 553.75,
-      "meta": 14025.68,
+      "meta": 14055.9,
       "leads_novos": 176,
       "ganhos": 17,
       "valor_ganhos": 49239.0,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 1048.28,
-      "meta": 11875.52,
+      "meta": 11923.68,
       "leads_novos": 166,
       "ganhos": 15,
       "valor_ganhos": 54358.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 96.61,
+      "meta": 96.98,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 5078.66,
+      "google": 5095.87,
       "meta": 0.0,
       "leads_novos": 18,
       "ganhos": 5,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 410.99,
+      "meta": 411.27,
       "leads_novos": 7,
       "ganhos": 2,
       "valor_ganhos": 4032.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 102.06,
+      "meta": 102.18,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -71,7 +71,7 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 15248.47,
+      "google": 15330.67,
       "meta": 0.0,
       "leads_novos": 271,
       "ganhos": 24,
@@ -101,9 +101,9 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 3776.83,
+      "google": 3805.49,
       "meta": 0.0,
-      "leads_novos": 52,
+      "leads_novos": 53,
       "ganhos": 0,
       "valor_ganhos": 0.0,
       "orcamento_diario_google": 325.0,
@@ -111,8 +111,8 @@
       "orcamento_diario": 325.0
     },
     "nao-mapeado": {
-      "google": 96.63,
-      "meta": 98.23,
+      "google": 98.24,
+      "meta": 99.4,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -128,7 +128,7 @@
         "canal": "google",
         "conta": "1301598996",
         "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
-        "gasto_brl": 96.63
+        "gasto_brl": 98.24
       },
       {
         "canal": "meta",
@@ -140,22 +140,22 @@
         "canal": "meta",
         "conta": "act_320965166251046",
         "campanha": "Post do Instagram: Médico, uma reclamação de...",
-        "gasto_brl": 5.47
+        "gasto_brl": 6.37
       },
       {
         "canal": "meta",
         "conta": "act_320965166251046",
         "campanha": "Post do Instagram: Médico foi AGREDIDO no...",
-        "gasto_brl": 3.56
+        "gasto_brl": 3.83
       }
     ],
     "avisos": [
-      "google 6351554556: total da conta 5078.66 x soma das campanhas 4957.56 (dif 121.10) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 15964.94 x soma das campanhas 15868.30 (dif 96.63) -> diferença lançada em NÃO MAPEADO",
-      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 96.63",
+      "google 6351554556: total da conta 5095.87 x soma das campanhas 4974.74 (dif 121.13) -> diferença lançada em DIREITO MÉDICO",
+      "google 1301598996: total da conta 16048.73 x soma das campanhas 15950.49 (dif 98.24) -> diferença lançada em NÃO MAPEADO",
+      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 98.24",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 89.20",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, uma reclamação de...\" R$ 5.47",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico foi AGREDIDO no...\" R$ 3.56"
+      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, uma reclamação de...\" R$ 6.37",
+      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico foi AGREDIDO no...\" R$ 3.83"
     ]
   }
 }
