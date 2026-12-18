@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T23:19:13Z",
+  "atualizadoEm": "2026-12-18T00:19:11Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.7256,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 553.75,
-      "meta": 14055.9,
+      "meta": 14082.76,
       "leads_novos": 176,
       "ganhos": 17,
       "valor_ganhos": 49239.0,
@@ -21,8 +21,8 @@
       "orcamento_diario": 673.8
     },
     "fies": {
-      "google": 1048.28,
-      "meta": 11923.68,
+      "google": 1051.72,
+      "meta": 11971.65,
       "leads_novos": 166,
       "ganhos": 15,
       "valor_ganhos": 54358.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 96.98,
+      "meta": 97.07,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 5095.87,
+      "google": 5113.85,
       "meta": 0.0,
       "leads_novos": 18,
       "ganhos": 5,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 411.27,
+      "meta": 411.48,
       "leads_novos": 7,
       "ganhos": 2,
       "valor_ganhos": 4032.0,
@@ -71,11 +71,11 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 15330.67,
+      "google": 15400.97,
       "meta": 0.0,
-      "leads_novos": 271,
-      "ganhos": 24,
-      "valor_ganhos": 101098.5,
+      "leads_novos": 274,
+      "ganhos": 25,
+      "valor_ganhos": 116098.5,
       "orcamento_diario_google": 1362.0,
       "orcamento_diario_meta": 0.0,
       "orcamento_diario": 1362.0
@@ -101,7 +101,7 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 3805.49,
+      "google": 3844.18,
       "meta": 0.0,
       "leads_novos": 53,
       "ganhos": 0,
@@ -111,8 +111,8 @@
       "orcamento_diario": 325.0
     },
     "nao-mapeado": {
-      "google": 98.24,
-      "meta": 99.4,
+      "google": 98.25,
+      "meta": 101.05,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -128,7 +128,7 @@
         "canal": "google",
         "conta": "1301598996",
         "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
-        "gasto_brl": 98.24
+        "gasto_brl": 98.25
       },
       {
         "canal": "meta",
@@ -140,22 +140,22 @@
         "canal": "meta",
         "conta": "act_320965166251046",
         "campanha": "Post do Instagram: Médico, uma reclamação de...",
-        "gasto_brl": 6.37
+        "gasto_brl": 7.37
       },
       {
         "canal": "meta",
         "conta": "act_320965166251046",
         "campanha": "Post do Instagram: Médico foi AGREDIDO no...",
-        "gasto_brl": 3.83
+        "gasto_brl": 4.48
       }
     ],
     "avisos": [
-      "google 6351554556: total da conta 5095.87 x soma das campanhas 4974.74 (dif 121.13) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 16048.73 x soma das campanhas 15950.49 (dif 98.24) -> diferença lançada em NÃO MAPEADO",
-      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 98.24",
+      "google 6351554556: total da conta 5113.85 x soma das campanhas 4992.69 (dif 121.16) -> diferença lançada em DIREITO MÉDICO",
+      "google 1301598996: total da conta 16119.04 x soma das campanhas 16020.79 (dif 98.25) -> diferença lançada em NÃO MAPEADO",
+      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 98.25",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 89.20",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, uma reclamação de...\" R$ 6.37",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico foi AGREDIDO no...\" R$ 3.83"
+      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, uma reclamação de...\" R$ 7.37",
+      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico foi AGREDIDO no...\" R$ 4.48"
     ]
   }
 }
