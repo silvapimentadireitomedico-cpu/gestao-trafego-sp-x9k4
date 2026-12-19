@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T21:19:01Z",
+  "atualizadoEm": "2026-12-19T22:19:02Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.6807,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 621.08,
-      "meta": 15209.8,
+      "meta": 15228.87,
       "leads_novos": 193,
       "ganhos": 18,
       "valor_ganhos": 49239.0,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 1136.8,
-      "meta": 13519.84,
+      "meta": 13554.28,
       "leads_novos": 183,
       "ganhos": 17,
       "valor_ganhos": 61839.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 104.68,
+      "meta": 105.0,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 5678.05,
+      "google": 5680.93,
       "meta": 0.0,
       "leads_novos": 19,
       "ganhos": 6,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 434.13,
+      "meta": 434.34,
       "leads_novos": 7,
       "ganhos": 2,
       "valor_ganhos": 4032.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 108.02,
+      "meta": 108.09,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -71,9 +71,9 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 16740.52,
+      "google": 16778.95,
       "meta": 0.0,
-      "leads_novos": 296,
+      "leads_novos": 297,
       "ganhos": 27,
       "valor_ganhos": 127078.5,
       "orcamento_diario_google": 1362.0,
@@ -101,7 +101,7 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 4277.88,
+      "google": 4288.76,
       "meta": 0.0,
       "leads_novos": 64,
       "ganhos": 0,
@@ -111,8 +111,8 @@
       "orcamento_diario": 325.0
     },
     "nao-mapeado": {
-      "google": 132.39,
-      "meta": 143.5,
+      "google": 132.53,
+      "meta": 145.55,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -128,7 +128,7 @@
         "canal": "google",
         "conta": "1301598996",
         "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
-        "gasto_brl": 132.39
+        "gasto_brl": 132.53
       },
       {
         "canal": "meta",
@@ -140,22 +140,22 @@
         "canal": "meta",
         "conta": "act_320965166251046",
         "campanha": "Post do Instagram: Médico, uma reclamação de...",
-        "gasto_brl": 26.98
+        "gasto_brl": 28.37
       },
       {
         "canal": "meta",
         "conta": "act_320965166251046",
         "campanha": "Post do Instagram: Médico foi AGREDIDO no...",
-        "gasto_brl": 27.32
+        "gasto_brl": 27.98
       }
     ],
     "avisos": [
-      "google 6351554556: total da conta 5678.05 x soma das campanhas 5439.69 (dif 238.36) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 17601.13 x soma das campanhas 17468.74 (dif 132.39) -> diferença lançada em NÃO MAPEADO",
-      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 132.39",
+      "google 6351554556: total da conta 5680.93 x soma das campanhas 5439.69 (dif 241.24) -> diferença lançada em DIREITO MÉDICO",
+      "google 1301598996: total da conta 17639.70 x soma das campanhas 17507.17 (dif 132.53) -> diferença lançada em NÃO MAPEADO",
+      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 132.53",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 89.20",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, uma reclamação de...\" R$ 26.98",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico foi AGREDIDO no...\" R$ 27.32"
+      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, uma reclamação de...\" R$ 28.37",
+      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico foi AGREDIDO no...\" R$ 27.98"
     ]
   }
 }
