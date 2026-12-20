@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T02:18:59Z",
+  "atualizadoEm": "2026-12-20T03:19:00Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.6807,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 634.89,
-      "meta": 15360.41,
+      "meta": 15383.42,
       "leads_novos": 193,
       "ganhos": 18,
       "valor_ganhos": 49239.0,
@@ -21,8 +21,8 @@
       "orcamento_diario": 673.8
     },
     "fies": {
-      "google": 1217.98,
-      "meta": 13789.2,
+      "google": 1187.36,
+      "meta": 13830.81,
       "leads_novos": 183,
       "ganhos": 17,
       "valor_ganhos": 61839.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 106.04,
+      "meta": 106.33,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 5690.81,
+      "google": 5690.91,
       "meta": 0.0,
       "leads_novos": 19,
       "ganhos": 6,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 434.67,
+      "meta": 434.93,
       "leads_novos": 7,
       "ganhos": 2,
       "valor_ganhos": 4032.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 108.14,
+      "meta": 108.17,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -71,7 +71,7 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 16795.01,
+      "google": 16798.18,
       "meta": 0.0,
       "leads_novos": 298,
       "ganhos": 27,
@@ -101,9 +101,9 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 4332.81,
+      "google": 4348.95,
       "meta": 0.0,
-      "leads_novos": 65,
+      "leads_novos": 66,
       "ganhos": 0,
       "valor_ganhos": 0.0,
       "orcamento_diario_google": 325.0,
@@ -111,8 +111,8 @@
       "orcamento_diario": 325.0
     },
     "nao-mapeado": {
-      "google": 136.24,
-      "meta": 150.38,
+      "google": 136.57,
+      "meta": 153.27,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -128,7 +128,7 @@
         "canal": "google",
         "conta": "1301598996",
         "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
-        "gasto_brl": 136.24
+        "gasto_brl": 136.57
       },
       {
         "canal": "meta",
@@ -140,22 +140,22 @@
         "canal": "meta",
         "conta": "act_320965166251046",
         "campanha": "Post do Instagram: Médico, uma reclamação de...",
-        "gasto_brl": 31.1
+        "gasto_brl": 33.66
       },
       {
         "canal": "meta",
         "conta": "act_320965166251046",
         "campanha": "Post do Instagram: Médico foi AGREDIDO no...",
-        "gasto_brl": 30.08
+        "gasto_brl": 30.41
       }
     ],
     "avisos": [
-      "google 6351554556: total da conta 5690.81 x soma das campanhas 5444.27 (dif 246.54) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 17667.94 x soma das campanhas 17531.70 (dif 136.24) -> diferença lançada em NÃO MAPEADO",
-      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 136.24",
+      "google 6351554556: total da conta 5690.91 x soma das campanhas 5444.27 (dif 246.64) -> diferença lançada em DIREITO MÉDICO",
+      "google 1301598996: total da conta 17671.44 x soma das campanhas 17534.87 (dif 136.57) -> diferença lançada em NÃO MAPEADO",
+      "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 136.57",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 89.20",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, uma reclamação de...\" R$ 31.10",
-      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico foi AGREDIDO no...\" R$ 30.08"
+      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, uma reclamação de...\" R$ 33.66",
+      "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico foi AGREDIDO no...\" R$ 30.41"
     ]
   }
 }
