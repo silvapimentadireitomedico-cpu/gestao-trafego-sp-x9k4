@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-27T00:19:07Z",
+  "atualizadoEm": "2026-12-27T01:18:59Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.6779,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 876.33,
-      "meta": 19749.51,
+      "meta": 19791.06,
       "leads_novos": 241,
       "ganhos": 20,
       "valor_ganhos": 60411.0,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 1585.25,
-      "meta": 20131.41,
+      "meta": 20211.47,
       "leads_novos": 239,
       "ganhos": 23,
       "valor_ganhos": 84134.0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 598.92,
+      "meta": 599.17,
       "leads_novos": 9,
       "ganhos": 2,
       "valor_ganhos": 4032.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 149.73,
+      "meta": 149.86,
       "leads_novos": 2,
       "ganhos": 1,
       "valor_ganhos": 2490.0,
@@ -71,7 +71,7 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 19965.36,
+      "google": 19979.59,
       "meta": 0.0,
       "leads_novos": 357,
       "ganhos": 33,
@@ -101,7 +101,7 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 6021.53,
+      "google": 6032.0,
       "meta": 0.0,
       "leads_novos": 94,
       "ganhos": 0,
@@ -151,7 +151,7 @@
     ],
     "avisos": [
       "google 6351554556: total da conta 7623.08 x soma das campanhas 7064.80 (dif 558.28) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 21125.03 x soma das campanhas 20900.34 (dif 224.70) -> diferença lançada em NÃO MAPEADO",
+      "google 1301598996: total da conta 21139.26 x soma das campanhas 20914.57 (dif 224.70) -> diferença lançada em NÃO MAPEADO",
       "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 224.70",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 89.20",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, uma reclamação de...\" R$ 69.72",
