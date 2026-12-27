@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-27T04:19:02Z",
+  "atualizadoEm": "2026-12-27T05:19:04Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.6779,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 876.33,
-      "meta": 19872.67,
+      "meta": 19886.08,
       "leads_novos": 242,
       "ganhos": 20,
       "valor_ganhos": 60411.0,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 1592.18,
-      "meta": 20319.31,
+      "meta": 20331.14,
       "leads_novos": 239,
       "ganhos": 23,
       "valor_ganhos": 84134.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 148.36,
+      "meta": 148.47,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 601.27,
+      "meta": 602.25,
       "leads_novos": 9,
       "ganhos": 2,
       "valor_ganhos": 4032.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 150.18,
+      "meta": 150.32,
       "leads_novos": 2,
       "ganhos": 1,
       "valor_ganhos": 2490.0,
