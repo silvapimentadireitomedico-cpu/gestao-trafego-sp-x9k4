@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30T13:19:02Z",
+  "atualizadoEm": "2026-12-30T14:18:59Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.6797,
@@ -12,18 +12,18 @@
   "gastos": {
     "aux-moradia": {
       "google": 955.45,
-      "meta": 22152.19,
+      "meta": 22182.26,
       "leads_novos": 278,
-      "ganhos": 23,
-      "valor_ganhos": 69384.0,
+      "ganhos": 24,
+      "valor_ganhos": 71175.0,
       "orcamento_diario_google": 38.0,
       "orcamento_diario_meta": 635.8,
       "orcamento_diario": 673.8
     },
     "fies": {
       "google": 1881.08,
-      "meta": 23434.68,
-      "leads_novos": 288,
+      "meta": 23479.45,
+      "leads_novos": 292,
       "ganhos": 24,
       "valor_ganhos": 86825.0,
       "orcamento_diario_google": 75.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 171.32,
+      "meta": 171.45,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 720.42,
+      "meta": 724.14,
       "leads_novos": 9,
       "ganhos": 2,
       "valor_ganhos": 4032.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 182.41,
+      "meta": 182.56,
       "leads_novos": 2,
       "ganhos": 1,
       "valor_ganhos": 2490.0,
@@ -71,7 +71,7 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 22232.27,
+      "google": 22430.44,
       "meta": 0.0,
       "leads_novos": 389,
       "ganhos": 35,
@@ -101,9 +101,9 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 7070.94,
+      "google": 7094.59,
       "meta": 0.0,
-      "leads_novos": 119,
+      "leads_novos": 120,
       "ganhos": 0,
       "valor_ganhos": 0.0,
       "orcamento_diario_google": 325.0,
@@ -151,7 +151,7 @@
     ],
     "avisos": [
       "google 6351554556: total da conta 9096.26 x soma das campanhas 8538.11 (dif 558.15) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 23483.00 x soma das campanhas 23258.31 (dif 224.70) -> diferença lançada em NÃO MAPEADO",
+      "google 1301598996: total da conta 23681.17 x soma das campanhas 23456.48 (dif 224.70) -> diferença lançada em NÃO MAPEADO",
       "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 224.70",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 89.20",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, uma reclamação de...\" R$ 69.72",
