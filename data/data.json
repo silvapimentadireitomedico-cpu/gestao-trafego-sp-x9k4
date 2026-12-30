@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30T22:18:58Z",
+  "atualizadoEm": "2026-12-30T23:18:59Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.6768,
@@ -11,9 +11,9 @@
   },
   "gastos": {
     "aux-moradia": {
-      "google": 1000.8,
-      "meta": 22445.17,
-      "leads_novos": 284,
+      "google": 1012.71,
+      "meta": 22477.51,
+      "leads_novos": 285,
       "ganhos": 24,
       "valor_ganhos": 71175.0,
       "orcamento_diario_google": 38.0,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 1928.82,
-      "meta": 23803.19,
+      "meta": 23822.32,
       "leads_novos": 300,
       "ganhos": 24,
       "valor_ganhos": 86825.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 174.12,
+      "meta": 174.61,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 9269.86,
+      "google": 9285.73,
       "meta": 0.0,
       "leads_novos": 31,
       "ganhos": 9,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 730.69,
+      "meta": 730.72,
       "leads_novos": 9,
       "ganhos": 2,
       "valor_ganhos": 4032.0,
@@ -71,7 +71,7 @@
       "orcamento_diario": 6.0
     },
     "seguro": {
-      "google": 22885.77,
+      "google": 22907.34,
       "meta": 0.0,
       "leads_novos": 395,
       "ganhos": 37,
@@ -101,7 +101,7 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 7243.41,
+      "google": 7269.81,
       "meta": 0.0,
       "leads_novos": 122,
       "ganhos": 0,
@@ -150,8 +150,8 @@
       }
     ],
     "avisos": [
-      "google 6351554556: total da conta 9269.86 x soma das campanhas 8711.71 (dif 558.15) -> diferença lançada em DIREITO MÉDICO",
-      "google 1301598996: total da conta 24138.58 x soma das campanhas 23913.88 (dif 224.70) -> diferença lançada em NÃO MAPEADO",
+      "google 6351554556: total da conta 9285.73 x soma das campanhas 8727.58 (dif 558.15) -> diferença lançada em DIREITO MÉDICO",
+      "google 1301598996: total da conta 24160.15 x soma das campanhas 23935.45 (dif 224.70) -> diferença lançada em NÃO MAPEADO",
       "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 224.70",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 89.20",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: Médico, uma reclamação de...\" R$ 69.72",
