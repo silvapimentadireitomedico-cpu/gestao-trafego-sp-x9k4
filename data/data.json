@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T08:19:03Z",
+  "atualizadoEm": "2026-12-31T09:18:58Z",
   "mesReferencia": "2026-12",
   "tipo": "corrente",
   "taxa_usd": 5.6768,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 1012.71,
-      "meta": 22636.85,
+      "meta": 22642.57,
       "leads_novos": 288,
       "ganhos": 24,
       "valor_ganhos": 71175.0,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 1944.66,
-      "meta": 23979.33,
+      "meta": 23984.98,
       "leads_novos": 300,
       "ganhos": 24,
       "valor_ganhos": 86825.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 177.02,
+      "meta": 177.07,
       "leads_novos": 1,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -41,7 +41,7 @@
       "orcamento_diario": 6.0
     },
     "direito-medico": {
-      "google": 9409.96,
+      "google": 9409.94,
       "meta": 0.0,
       "leads_novos": 32,
       "ganhos": 9,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 735.19,
+      "meta": 735.3,
       "leads_novos": 9,
       "ganhos": 2,
       "valor_ganhos": 4032.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 185.7,
+      "meta": 186.06,
       "leads_novos": 2,
       "ganhos": 1,
       "valor_ganhos": 2490.0,
@@ -101,7 +101,7 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 7334.32,
+      "google": 7340.27,
       "meta": 0.0,
       "leads_novos": 122,
       "ganhos": 0,
@@ -150,7 +150,7 @@
       }
     ],
     "avisos": [
-      "google 6351554556: total da conta 9409.96 x soma das campanhas 8851.81 (dif 558.15) -> diferença lançada em DIREITO MÉDICO",
+      "google 6351554556: total da conta 9409.94 x soma das campanhas 8851.81 (dif 558.13) -> diferença lançada em DIREITO MÉDICO",
       "google 1301598996: total da conta 24259.88 x soma das campanhas 24035.19 (dif 224.70) -> diferença lançada em NÃO MAPEADO",
       "NÃO MAPEADO: google 1301598996 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ 224.70",
       "NÃO MAPEADO: meta act_320965166251046 \"Post do Instagram: O CFM reconheceu oficialmente...\" R$ 89.20",
