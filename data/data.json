@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-01T07:19:03Z",
+  "atualizadoEm": "2027-01-01T08:19:01Z",
   "mesReferencia": "2027-01",
   "tipo": "corrente",
   "taxa_usd": 5.6768,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 15.77,
-      "meta": 108.1,
+      "meta": 114.89,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 0.0,
-      "meta": 42.91,
+      "meta": 46.57,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 0.17,
+      "meta": 0.2,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 0.34,
+      "meta": 0.35,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
