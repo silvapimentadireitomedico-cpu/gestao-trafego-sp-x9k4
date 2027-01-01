@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-01T04:19:00Z",
+  "atualizadoEm": "2027-01-01T05:19:00Z",
   "mesReferencia": "2027-01",
   "tipo": "corrente",
   "taxa_usd": 5.6768,
@@ -12,7 +12,7 @@
   "gastos": {
     "aux-moradia": {
       "google": 15.77,
-      "meta": 41.18,
+      "meta": 76.31,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -22,7 +22,7 @@
     },
     "fies": {
       "google": 0.0,
-      "meta": 17.32,
+      "meta": 31.17,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -32,7 +32,7 @@
     },
     "fies-suspensao": {
       "google": 0.0,
-      "meta": 0.37,
+      "meta": 1.04,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -52,7 +52,7 @@
     },
     "inss": {
       "google": 0.0,
-      "meta": 0.06,
+      "meta": 0.11,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -62,7 +62,7 @@
     },
     "provab": {
       "google": 0.0,
-      "meta": 0.0,
+      "meta": 0.02,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -101,7 +101,7 @@
       "orcamento_diario": 141.0
     },
     "erro-medico": {
-      "google": 2.95,
+      "google": 5.89,
       "meta": 0.0,
       "leads_novos": 0,
       "ganhos": 0,
@@ -112,7 +112,7 @@
     },
     "nao-mapeado": {
       "google": 0.0,
-      "meta": -0.39,
+      "meta": 0.0,
       "leads_novos": 0,
       "ganhos": 0,
       "valor_ganhos": 0.0,
@@ -123,17 +123,7 @@
   },
   "mapa_gasto": {
     "versao_regras": "2026-10-09",
-    "nao_mapeado": [
-      {
-        "canal": "meta",
-        "conta": "act_320965166251046",
-        "campanha": "(gasto da conta fora de campanha: YouTube/rede cruzada)",
-        "gasto_brl": -0.39
-      }
-    ],
-    "avisos": [
-      "meta act_320965166251046: total da conta 58.54 x soma das campanhas 58.93 (dif -0.39) -> diferença lançada em NÃO MAPEADO",
-      "NÃO MAPEADO: meta act_320965166251046 \"(gasto da conta fora de campanha: YouTube/rede cruzada)\" R$ -0.39"
-    ]
+    "nao_mapeado": [],
+    "avisos": []
   }
 }
